@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>t3stcontVismin</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html>
+<head>
+  <title>Container Optimizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>VisMin Container Optimizer</h2>
+
+<label>Total CBM</label>
+<input type="number" id="totalCbm" value="54" readonly>
+
+<table>
+  <tr>
+    <th style="width: 25%;"> Input No. of Containers</th>
+    <th style="width: 75%;">Container Type</th>
+  </tr>
+  <tr>
+    <td><input type="number" class="containerQty" min="0" value="0"></td>
+    <td>
+      <select class="containerType">
+        <option value="28.3">20FT 3PL-28.3C Sea Freight (28.3 CBM)</option> 
+      </select>
+    </td>
+  </tr>
+</table>
+
+<button onclick="calculate()">Check Optimization</button>
+
+<div class="result-box" id="result"></div>
+
+<script src="script.js"></script>
+<button type="button" onclick="resetForm()">Reset</button>
+
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
